@@ -1,0 +1,141 @@
+
+/* RESET CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BACKGROUND */
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf2ff;
+    color: #333;
+    padding: 25px;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 750px;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    background: #1769aa;
+    color: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.header h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 15px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* JUDUL CARD */
+.card h2,
+.card h3 {
+    color: #1769aa;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #dceaff;
+    padding-bottom: 12px;
+}
+
+/* BARIS STRUK */
+.baris {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 5px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+/* TEKS STRUK */
+.baris span:first-child {
+    color: #555;
+}
+
+.baris span:last-child,
+.baris strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+/* PEMISAH */
+.pemisah {
+    margin-top: 15px;
+    border-top: 2px dashed #aaa;
+}
+
+/* TOTAL PEMBAYARAN */
+.total {
+    background: #e3f0ff;
+    color: #1769aa;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 6px;
+}
+
+/* UANG KEMBALIAN */
+.kembalian {
+    color: #16834a;
+    font-weight: bold;
+}
+
+/* DEBUGGING */
+.debug {
+    background: #f8fbff;
+}
+
+.debug p {
+    margin: 12px 0;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.debug code {
+    background: #e3efff;
+    color: #1769aa;
+    padding: 3px 7px;
+    border-radius: 4px;
+}
+
+/* RESPONSIVE HP */
+@media screen and (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .baris {
+        font-size: 12px;
+    }
+}
+
+

@@ -1,0 +1,423 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jawaban LKPD JavaScript</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            margin: 0;
+            padding: 25px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        h1, h2 {
+            color: #24476b;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0 25px;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background: #dceaf7;
+        }
+
+        .jawaban {
+            background: #f8fafc;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+        }
+
+        .identitas {
+            line-height: 2;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Jawaban LKPD JavaScript</h1>
+    <h2>Proyek SMART VOUCHER</h2>
+
+    <div class="identitas">
+        Nama: Meysa Anggraeni<br>
+        Kelas: X PPLG 1<br>
+        Absen: 13
+    </div>
+
+    <h2>1. Data Produk Voucher</h2>
+
+    <table>
+        <tr>
+            <th>Jenis Voucher</th>
+            <th>Harga</th>
+        </tr>
+        <tr>
+            <td>Voucher 1 Jam</td>
+            <td>Rp2.000</td>
+        </tr>
+        <tr>
+            <td>Voucher 3 Jam</td>
+            <td>Rp5.000</td>
+        </tr>
+        <tr>
+            <td>Voucher 1 Hari</td>
+            <td>Rp10.000</td>
+        </tr>
+        <tr>
+            <td>Voucher 7 Hari</td>
+            <td>Rp25.000</td>
+        </tr>
+        <tr>
+            <td>Voucher 30 Hari</td>
+            <td>Rp75.000</td>
+        </tr>
+    </table>
+
+    <h2>2. Data Transaksi</h2>
+
+    <div class="jawaban">
+        Nama pelanggan: Budi Santoso<br>
+        Kelas: XI TKJ 1<br>
+        Kode transaksi: SV-001<br>
+        Jenis voucher: 1 Hari<br>
+        Harga voucher: Rp10.000<br>
+        Jumlah pembelian: 3<br>
+        Uang pembayaran: Rp50.000
+    </div>
+
+    <h2>3. Ketentuan Perhitungan</h2>
+
+    <table>
+        <tr>
+            <th>Komponen</th>
+            <th>Rumus</th>
+        </tr>
+        <tr>
+            <td>Subtotal</td>
+            <td>Harga voucher × jumlah</td>
+        </tr>
+        <tr>
+            <td>Diskon</td>
+            <td>5% × subtotal</td>
+        </tr>
+        <tr>
+            <td>Biaya administrasi</td>
+            <td>Rp1.000</td>
+        </tr>
+        <tr>
+            <td>Total pembayaran</td>
+            <td>Subtotal − diskon + biaya administrasi</td>
+        </tr>
+        <tr>
+            <td>Uang kembalian</td>
+            <td>Uang pembayaran − total pembayaran</td>
+        </tr>
+    </table>
+
+    <h2>4. Fitur Wajib Aplikasi</h2>
+
+    <div class="jawaban">
+        <b>A. Identitas transaksi</b><br>
+        Variabel yang digunakan yaitu nama pelanggan,
+        kelas pelanggan, dan kode transaksi.
+    </div>
+
+    <div class="jawaban">
+        <b>B. Manipulasi string</b><br>
+        toUpperCase() untuk mengubah huruf menjadi kapital.<br>
+        toLowerCase() untuk mengubah huruf menjadi kecil.<br>
+        trim() untuk menghapus spasi di awal dan akhir.<br>
+        length untuk menghitung jumlah karakter.<br>
+        Penggabungan string untuk membuat kode transaksi.
+    </div>
+
+    <div class="jawaban">
+        <b>C. Perhitungan transaksi</b><br>
+        Menggunakan operator +, -, *, dan / untuk
+        melakukan perhitungan transaksi.
+    </div>
+
+    <div class="jawaban">
+        <b>D. Output transaksi</b><br>
+        Hasil transaksi ditampilkan menggunakan
+        console.log(), alert(), atau elemen HTML.
+    </div>
+
+    <h2>5. Hasil Transaksi</h2>
+
+    <table>
+        <tr>
+            <th>Detail Transaksi</th>
+            <th>Nilai</th>
+        </tr>
+        <tr>
+            <td>Nama pelanggan</td>
+            <td>BUDI SANTOSO</td>
+        </tr>
+        <tr>
+            <td>Kelas</td>
+            <td>XI TKJ 1</td>
+        </tr>
+        <tr>
+            <td>Kode transaksi</td>
+            <td>SV-001</td>
+        </tr>
+        <tr>
+            <td>Voucher</td>
+            <td>1 Hari</td>
+        </tr>
+        <tr>
+            <td>Harga voucher</td>
+            <td>Rp10.000</td>
+        </tr>
+        <tr>
+            <td>Jumlah</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>Subtotal</td>
+            <td>Rp30.000</td>
+        </tr>
+        <tr>
+            <td>Diskon 5%</td>
+            <td>Rp1.500</td>
+        </tr>
+        <tr>
+            <td>Biaya administrasi</td>
+            <td>Rp1.000</td>
+        </tr>
+        <tr>
+            <td>Total pembayaran</td>
+            <td>Rp29.500</td>
+        </tr>
+        <tr>
+            <td>Uang pembayaran</td>
+            <td>Rp50.000</td>
+        </tr>
+        <tr>
+            <td>Uang kembalian</td>
+            <td>Rp20.500</td>
+        </tr>
+    </table>
+
+    <h2>7. Tantangan Teknis</h2>
+
+    <table>
+        <tr>
+            <th>No.</th>
+            <th>Jawaban</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Nama ditampilkan menggunakan toUpperCase().</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Spasi dibersihkan menggunakan trim().</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Jumlah karakter dihitung menggunakan length.</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Kode transaksi dibuat dengan penggabungan string.</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Subtotal = harga × jumlah.</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Diskon = subtotal × 5 / 100.</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>Total = subtotal − diskon + biaya administrasi.</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>Kembalian = pembayaran − total.</td>
+        </tr>
+        <tr>
+            <td>9</td>
+            <td>Menampilkan tipe data menggunakan typeof.</td>
+        </tr>
+        <tr>
+            <td>10</td>
+            <td>Laporan transaksi ditampilkan menggunakan console.log().</td>
+        </tr>
+    </table>
+
+    <h2>8. Skenario Pengujian</h2>
+
+    <table>
+        <tr>
+            <th>Kasus</th>
+            <th>Subtotal</th>
+            <th>Diskon</th>
+            <th>Total</th>
+            <th>Kembalian</th>
+            <th>Lulus?</th>
+        </tr>
+        <tr>
+            <td>A</td>
+            <td>Rp10.000</td>
+            <td>Rp500</td>
+            <td>Rp10.500</td>
+            <td>Rp9.500</td>
+            <td>Lulus</td>
+        </tr>
+        <tr>
+            <td>B</td>
+            <td>Rp30.000</td>
+            <td>Rp1.500</td>
+            <td>Rp29.500</td>
+            <td>Rp20.500</td>
+            <td>Lulus</td>
+        </tr>
+        <tr>
+            <td>C</td>
+            <td>Rp50.000</td>
+            <td>Rp2.500</td>
+            <td>Rp48.500</td>
+            <td>Rp11.500</td>
+            <td>Lulus</td>
+        </tr>
+        <tr>
+            <td>D</td>
+            <td>Rp75.000</td>
+            <td>Rp3.750</td>
+            <td>Rp72.250</td>
+            <td>Rp27.750</td>
+            <td>Lulus</td>
+        </tr>
+        <img src="DDPPLG/kasus a.jpg" width=100% />
+    </table>
+
+    <h2>10. Pertanyaan Refleksi dan Wawancara</h2>
+
+    <div class="jawaban">
+        <b>1. Mengapa harga voucher menggunakan number?</b><br>
+        Karena harga voucher digunakan untuk perhitungan
+        matematika seperti perkalian dan pengurangan.
+    </div>
+
+    <div class="jawaban">
+        <b>2. Apa perbedaan let, const, dan var?</b><br>
+        let digunakan untuk variabel yang nilainya dapat berubah.
+        const untuk nilai yang tidak dapat diubah.
+        var merupakan cara lama untuk membuat variabel.
+    </div>
+
+    <div class="jawaban">
+        <b>3. Apa yang terjadi jika prompt() langsung dikalikan?</b><br>
+        Hasil prompt() berupa string, sehingga sebaiknya
+        diubah menjadi number terlebih dahulu.
+    </div>
+
+    <div class="jawaban">
+        <b>4. Mengapa trim() berguna?</b><br>
+        Untuk menghapus spasi di awal dan akhir nama
+        agar data lebih rapi.
+    </div>
+
+    <div class="jawaban">
+        <b>5. Perbedaan toUpperCase() dan toLowerCase()</b><br>
+        toUpperCase() mengubah huruf menjadi kapital,
+        sedangkan toLowerCase() mengubah huruf menjadi kecil.
+    </div>
+
+    <div class="jawaban">
+        <b>6. Bagaimana menghitung diskon 5%?</b><br>
+        Diskon dihitung dengan rumus subtotal × 5 / 100.
+    </div>
+
+    <div class="jawaban">
+        <b>7. Perbedaan operator + untuk string dan number</b><br>
+        Pada string, + digunakan untuk menggabungkan teks.
+        Pada number, + digunakan untuk menjumlahkan angka.
+    </div>
+
+    <div class="jawaban">
+        <b>8. Mengapa JavaScript dipisahkan ke file eksternal?</b><br>
+        Agar kode lebih rapi, mudah dibaca, dan mudah diperbaiki.
+    </div>
+
+    <div class="jawaban">
+        <b>9. Apa fungsi console.log()?</b><br>
+        Untuk menampilkan data atau hasil perhitungan
+        dan membantu menemukan kesalahan program.
+    </div>
+
+    <div class="jawaban">
+        <b>10. Jika jumlah voucher berubah dari 3 menjadi 10?</b><br>
+        Bagian variabel jumlah voucher yang harus diubah.
+        Perhitungan subtotal dan total akan menyesuaikan.
+    </div>
+
+    <h2>11. Misi Tambahan</h2>
+
+    <div class="jawaban">
+        Kode transaksi dapat dibuat dari gabungan inisial
+        nama pelanggan dan kelas. Ringkasan transaksi
+        dibuat menggunakan template literal. Jumlah
+        karakter nama dihitung menggunakan length
+        setelah trim().
+    </div>
+
+    <h2>12. Checklist Pengumpulan</h2>
+
+    <div class="jawaban">
+        ✓ Folder proyek smart-voucher<br>
+        ✓ File index.html, style.css, dan script.js<br>
+        ✓ Screenshot tampilan aplikasi<br>
+        ✓ Screenshot hasil perhitungan di console<br>
+        ✓ Screenshot empat skenario pengujian<br>
+        ✓ Penjelasan minimal lima bagian kode
+    </div>
+
+</div>
+
+</body>
+</html>
